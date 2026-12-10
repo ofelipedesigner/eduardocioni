@@ -1,7 +1,5 @@
-# Landing page — Eduardo Cioni
+# Landing page — Sorriso Prime Odontologia
 
-Prévia da landing page do cirurgião-dentista Eduardo Cioni (CRO-PR 40177) — estética e reabilitação do sorriso: lentes dentais, facetas em resina composta, prótese dentária e clareamento dental.
+Prévia da landing page da clínica odontológica fictícia Sorriso Prime Odontologia — estética e reabilitação do sorriso: lentes dentais, facetas em resina composta, prótese dentária e clareamento dental.
 
-Atendimento no Paraná. Agendamento via WhatsApp (44) 99933-9251.
-
-Site publicado em: https://ofelipedesigner.github.io/eduardocioni/
+Site publicado em: https://ofelipedesigner.github.io/sorrisoprime/
